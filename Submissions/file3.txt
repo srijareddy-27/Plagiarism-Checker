@@ -1,0 +1,4 @@
+Machine learning is a branch of artificial intelligence.
+It focuses on building systems that learn from data.
+Machine learning algorithms are used in prediction, classification, and data analysis.
+It is widely applied in healthcare, finance, and recommendation systems.

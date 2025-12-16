@@ -1,0 +1,4 @@
+Java is an object oriented programming language used for software development.
+It is commonly used to build web applications and desktop applications.
+Java provides object oriented features like inheritance, encapsulation, and polymorphism.
+The Java language is platform independent and runs on the JVM.
